@@ -103,7 +103,7 @@ Contributions, issues, and feature requests are welcome. Feel free to fork the r
 
 ## License
 
-This project is open-source. Consider adding an `MIT` `LICENSE` file to the repository.
+This project is open-source.
 
 ```
 
